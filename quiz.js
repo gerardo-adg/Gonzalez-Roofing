@@ -7,7 +7,7 @@
   let advance; // pending move to the next step
 
   // Step 2 depends on what they picked in step 1
-  const roofTypes = ["Shingle", "Tile", "Metal", "Other or not sure"];
+  const roofTypes = ["Shingle", "Tile", "Metal", "TPO (flat roof)", "Other or not sure"];
   const details = {
     "Roof repair": ["What's going on?", ["Water is coming in", "Missing or damaged shingles / tiles", "Storm damage", "Something else"]],
     "Seamless gutters": ["What's going on with your gutters?", ["Leaking or sagging", "Replacing old ones", "I don't have gutters yet", "Not sure"]]
