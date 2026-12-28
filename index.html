@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#9b1d21">
+<title>Gonzalez Roofing | Request a Roof Estimate in Lodi</title>
+<meta name="description" content="Answer a few quick questions and request a roof estimate from Gonzalez Roofing, roofing Lodi since 2003. CSLB #1077176.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="topbar">Roofing Lodi since 2003</div>
+<header>
+  <img class="logo" src="assets/logo.webp" alt="Gonzalez Roofing" width="809" height="102">
+</header>
+
+<main>
+  <div class="top" id="top">
+    <div class="hero" id="hero">
+      <p class="eyebrow">Lodi, Stockton &amp; Galt homeowners</p>
+      <p class="big">A new roof changes <strong>the whole house.</strong></p>
+      <p class="lede">Eric checks your roof himself and tells you straight.</p>
+      <img class="shot" src="assets/work-1.webp" alt="Home with a new dark shingle roof" width="900" height="675">
+    </div>
+
+    <div class="card">
+      <div class="progress" id="progress" role="progressbar" aria-label="Quiz progress" aria-valuemin="1" aria-valuemax="4" aria-valuenow="1">
+        <span id="stepLabel">Step 1 of 4</span>
+        <div><i class="on"></i><i></i><i></i><i></i></div>
+      </div>
+
+      <section class="step" data-step="1">
+        <h1 tabindex="-1">What can we help you with?</h1>
+        <div class="list" data-q="project">
+          <button type="button" data-v="Roof replacement">A new roof</button>
+          <button type="button" data-v="Roof repair">A repair or leak</button>
+          <button type="button" data-v="Seamless gutters">Seamless rain gutters</button>
+          <button type="button" data-v="Not sure">I'm not sure yet</button>
+        </div>
+      </section>
+
+      <section class="step" data-step="2" hidden>
+        <h1 tabindex="-1" id="detailTitle">About how old is your roof?</h1>
+        <div class="list" data-q="detail"></div>
+        <button type="button" class="back">Back</button>
+      </section>
+
+      <section class="step" data-step="3" hidden>
+        <h1 tabindex="-1">How soon do you want it done?</h1>
+        <div class="list" data-q="timeline">
+          <button type="button" data-v="As soon as possible">As soon as possible</button>
+          <button type="button" data-v="Within a month">Within a month</button>
+          <button type="button" data-v="In 1 to 3 months">In 1 to 3 months</button>
+          <button type="button" data-v="Just researching">Just researching</button>
+        </div>
+        <button type="button" class="back">Back</button>
+      </section>
+
+      <section class="step" data-step="4" hidden>
+        <h1 tabindex="-1">Last step. Where can we reach you?</h1>
+        <p class="sub">We'll contact you to set up your <b>estimate</b>.</p>
+
+        <form id="lead" name="estimate-quiz" method="POST" data-netlify="true" netlify-honeypot="company" novalidate>
+          <input type="hidden" name="form-name" value="estimate-quiz">
+          <p class="hp" aria-hidden="true"><label>Company<input name="company" tabindex="-1" autocomplete="off"></label></p>
+          <input type="hidden" name="project">
+          <input type="hidden" name="detail">
+          <input type="hidden" name="timeline">
+          <input type="hidden" name="page">
+          <input type="hidden" name="utm_source">
+          <input type="hidden" name="utm_medium">
+          <input type="hidden" name="utm_campaign">
+          <input type="hidden" name="utm_content">
+          <input type="hidden" name="utm_term">
+          <input type="hidden" name="fbclid">
+          <label>Full name<input name="name" autocomplete="name" required></label>
+          <label>Phone<input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+          <label>City<input name="city" autocomplete="address-level2" required></label>
+          <label>Email <em>(optional)</em><input name="email" type="email" autocomplete="email"></label>
+          <label class="consent"><input type="checkbox" name="sms_consent" value="yes">
+            <span>I agree to receive calls and texts from Gonzalez Roofing about my request. Message and data rates may apply. Reply STOP to opt out. Consent is not a condition of purchase. <a href="privacy.html" target="_blank">Privacy policy</a></span></label>
+          <p class="error" id="error" role="alert" hidden></p>
+          <button type="submit" class="cta">Request my estimate</button>
+        </form>
+        <button type="button" class="back">Back</button>
+      </section>
+
+      <section class="step" data-step="5" hidden>
+        <h1 tabindex="-1">Got it. Talk soon.</h1>
+        <p class="sub">Thanks<span id="who"></span>. We received your request and will reach out to set up your estimate.</p>
+        <p class="preview" id="preview" hidden>Preview mode: no lead was sent.</p>
+        <p class="sub">Active leak? Call us now.</p>
+        <a class="cta" data-tel href="tel:+12093692932">Call <span data-phone>(209) 369-2932</span></a>
+      </section>
+    </div>
+  </div>
+
+  <section class="why" aria-labelledby="whyTitle">
+    <h2 id="whyTitle">What to expect</h2>
+    <ol>
+      <li><b>The owner comes out.</b> Eric runs the estimates himself.</li>
+      <li><b>Permits handled.</b> We take care of the city paperwork.</li>
+      <li><b>Clean finish.</b> The crew cleans up when the job is done.</li>
+    </ol>
+  </section>
+
+  <section class="work" aria-labelledby="workTitle">
+    <h2 id="workTitle">Recent roofing work</h2>
+    <div class="carousel">
+      <div class="track" tabindex="0">
+        <img src="assets/work-2.webp" alt="New shingle roof on a two story home" width="900" height="675" loading="lazy">
+        <img src="assets/work-3.webp" alt="Crew installing shingles on a roof" width="900" height="675" loading="lazy">
+        <img src="assets/work-4.webp" alt="Close view of new shingles and a skylight" width="900" height="675" loading="lazy">
+        <img src="assets/work-5.webp" alt="Roof with underlayment going on" width="765" height="1020" loading="lazy">
+        <img src="assets/work-6.webp" alt="Tile roof being replaced" width="900" height="674" loading="lazy">
+        <img src="assets/work-1.webp" alt="Home with a new dark shingle roof" width="900" height="675" loading="lazy">
+      </div>
+      <div class="arrows">
+        <button type="button" data-dir="-1" aria-label="Previous photo">←</button>
+        <button type="button" data-dir="1" aria-label="Next photo">→</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews" aria-labelledby="reviewsTitle">
+    <h2 id="reviewsTitle">From our customers</h2>
+    <figure class="review">
+      <blockquote>“I appreciated his honest, no-pressure approach. I felt confident that he was recommending what was truly needed rather than trying to make a sale.”</blockquote>
+      <figcaption><b>Spike Gilley</b></figcaption>
+    </figure>
+    <figure class="review">
+      <blockquote>“Throughout the project, Eric regularly checked on the progress and even sent me photos to keep me updated.”</blockquote>
+      <figcaption><b>Spike Gilley</b></figcaption>
+    </figure>
+    <figure class="review">
+      <blockquote>“Absolutely 💯 beautiful job!! I'm so happy with the outcome of my roof and all the extras they did!”</blockquote>
+      <figcaption><b>Shelli Hannah</b></figcaption>
+    </figure>
+    <a class="cta" href="#top">Request my estimate</a>
+  </section>
+</main>
+
+<footer>
+  <p>Gonzalez Roofing · Serving Lodi, Stockton, Galt, Acampo and nearby</p>
+  <p><a data-tel href="tel:+12093692932" data-phone>(209) 369-2932</a></p>
+  <p>CSLB #1077176 · <a href="privacy.html">Privacy policy</a></p>
+</footer>
+
+<script src="config.js"></script>
+<script src="quiz.js"></script>
+</body>
+</html>
