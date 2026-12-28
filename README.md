@@ -23,4 +23,9 @@ Phone number, Meta Pixel ID and an optional webhook URL for a CRM.
 - [ ] Send a test lead on the live site and confirm it arrives
 - [ ] Confirm the photos are Gonzalez Roofing jobs
 - [ ] Get permission to show the two customer reviews
-- [ ] Client to review `privacy.html`
+- [ ] Client to review `privacy.html` and `terms.html`
+
+## A2P / SMS (GoHighLevel)
+- `text-us.html` is the only SMS opt-in: paste the GHL chat widget code at the marked comment.
+- `privacy.html` and `terms.html` carry the SMS wording. The footer on every page links to all three.
+- The business name and address in the footer and legal pages must match the EIN letter and GHL Business Profile.

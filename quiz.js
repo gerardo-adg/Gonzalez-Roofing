@@ -141,7 +141,6 @@
     field("page").value = location.href;
     const payload = new URLSearchParams(new FormData(form));
     payload.set("phone", "+1" + digits);
-    if (!payload.has("sms_consent")) payload.set("sms_consent", "no");
 
     // Local preview has nowhere to send leads
     const preview = ["localhost", "127.0.0.1", ""].includes(location.hostname);
