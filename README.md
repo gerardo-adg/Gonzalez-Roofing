@@ -1,6 +1,6 @@
 # Gonzalez Roofing quiz funnel
 
-Static 4-step quiz: service, roof age or problem, timing, contact details, then a thank-you screen.
+Static 4-step quiz: service, roof type or problem, timing, contact details, then a thank-you screen.
 
 ## Run it
     python3 -m http.server 8000

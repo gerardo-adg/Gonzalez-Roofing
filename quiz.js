@@ -7,7 +7,7 @@
   let advance; // pending move to the next step
 
   // Step 2 depends on what they picked in step 1
-  const roofAge = ["Under 10 years", "10 to 20 years", "Over 20 years", "Not sure"];
+  const roofTypes = ["Shingle", "Tile", "Metal", "Other or not sure"];
   const details = {
     "Roof repair": ["What's going on?", ["Water is coming in", "Missing or damaged shingles / tiles", "Storm damage", "Something else"]],
     "Seamless gutters": ["What's going on with your gutters?", ["Leaking or sagging", "Replacing old ones", "I don't have gutters yet", "Not sure"]]
@@ -57,7 +57,7 @@
   document.querySelectorAll(".back").forEach((b) => b.addEventListener("click", () => history.back()));
 
   function setDetail() {
-    const [title, options] = details[answers.project] || ["About how old is your roof?", roofAge];
+    const [title, options] = details[answers.project] || ["What kind of roof do you have?", roofTypes];
     $("#detailTitle").textContent = title;
     $('[data-q="detail"]').replaceChildren(...options.map((v) => {
       const b = document.createElement("button");
